@@ -1,0 +1,6 @@
+{
+    "name": "telegram/earning-bot",
+    "description": "Telegram earning bot with inline keyboard",
+    "type": "project",
+    "require": {}
+}

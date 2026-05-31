@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  bot:
+    build: .
+    ports:
+      - "8080:80"
+    environment:
+      - BOT_TOKEN=Place_Your_Token_Here
+      # For local testing, RENDER_EXTERNAL_URL must be set manually (use ngrok or similar)
+      - RENDER_EXTERNAL_URL=http://localhost:8080
+    volumes:
+      - ./users.json:/var/www/html/users.json
+      - ./error.log:/var/www/html/error.log
